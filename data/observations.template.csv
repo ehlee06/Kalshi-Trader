@@ -1,0 +1,1 @@
+event_id,market_ticker,target_term,event_start_time,open_time,close_time,decision_time,yes_bid,yes_ask,last_price,volume_30m,volume_60m,open_interest,mid_change_5m,mid_change_30m,bid_change_30m,hours_since_open,minutes_history,outcome_yes
