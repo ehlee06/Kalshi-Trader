@@ -1,0 +1,20 @@
+{
+  "xgb": {
+    "n_estimators": 500,
+    "max_depth": 3,
+    "learning_rate": 0.015,
+    "subsample": 0.85,
+    "colsample_bytree": 0.75,
+    "min_child_weight": 5,
+    "reg_lambda": 12.0
+  },
+  "features": [
+    "yes_bid", "yes_ask", "yes_mid", "yes_spread",
+    "log_volume_30m", "log_volume_60m", "log_open_interest",
+    "mid_change_5m", "mid_change_30m", "bid_change_30m", "hours_since_open",
+    "minutes_history", "event_peer_yes_mid", "event_peer_yes_bid",
+    "event_peer_log_volume_30m", "event_market_count", "term_prior_rate",
+    "term_prior_log_count", "target_term"
+  ],
+  "minimum_no_edge": 0.03
+}
