@@ -1,0 +1,72 @@
+[
+  {
+    "file": "data/obs_360min.csv",
+    "events": 90,
+    "tune_events": 45,
+    "fresh_test_events": 22,
+    "seen_events": 23,
+    "configs_tried": 384,
+    "selected": {
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 400,
+        "learning_rate": 0.02,
+        "min_child_weight": 15,
+        "reg_lambda": 20,
+        "subsample": 0.85,
+        "colsample_bytree": 0.75
+      },
+      "blend_weight": 1.0,
+      "min_edge": 0.08,
+      "validation": {
+        "trades": 31,
+        "events": 8,
+        "ret": 0.10062893081761004,
+        "lo": -0.04853940373198886,
+        "hi": 0.3653275674117882,
+        "profitable_events": 6,
+        "pnl": 1.9199999999999995
+      }
+    },
+    "fresh_test": {
+      "model": {
+        "trades": 46,
+        "events": 12,
+        "ret": 0.11821086261980827,
+        "lo": -0.08564042625561849,
+        "hi": 0.3528187768031692,
+        "profitable_events": 9,
+        "pnl": 2.959999999999999
+      },
+      "naive_no_all_unsettled": {
+        "trades": 496,
+        "events": 19,
+        "ret": 0.04636478441277285,
+        "lo": -0.08656098683287838,
+        "hi": 0.17990805561506248,
+        "profitable_events": 11,
+        "pnl": 12.849999999999994
+      }
+    },
+    "seen_last_25pct": {
+      "model": {
+        "trades": 28,
+        "events": 9,
+        "ret": 0.22306348281887015,
+        "lo": -0.12050218910377221,
+        "hi": 0.5090068879422682,
+        "profitable_events": 6,
+        "pnl": 3.83
+      },
+      "naive_no_all_unsettled": {
+        "trades": 362,
+        "events": 14,
+        "ret": 0.010795935647756138,
+        "lo": -0.15156250522401749,
+        "hi": 0.16821456206733118,
+        "profitable_events": 6,
+        "pnl": 2.04
+      }
+    }
+  }
+]

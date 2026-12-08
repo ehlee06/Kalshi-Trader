@@ -1,0 +1,86 @@
+[
+  {
+    "file": "data/obs_60min.csv",
+    "rows": 2749,
+    "events": 97,
+    "train_events": 72,
+    "holdout_events": 25,
+    "holdout_rows": 649,
+    "share_of_holdout_with_unsettled_quotes": 0.378,
+    "model_brier": 0.05348793271298541,
+    "mid_brier": 0.05605928351309707,
+    "model_logloss": 0.17776058614253998,
+    "mid_logloss": 0.18107687515144738,
+    "brier_diff_model_minus_mid": -0.0025713508001116644,
+    "brier_diff_95ci_event_bootstrap": [
+      -0.009675687875400418,
+      0.002898207954723876
+    ],
+    "events_model_beats_mid": 7,
+    "no_only_backtest": {
+      "minimum_predicted_edge_dollars": 0.03,
+      "trades": 85,
+      "wins": 68,
+      "net_pnl_dollars_per_contract": 4.08,
+      "capital_deployed_dollars": 63.92,
+      "return_on_deployed_capital": 0.0638,
+      "mean_predicted_edge_dollars": 0.0726
+    }
+  },
+  {
+    "file": "data/obs_180min.csv",
+    "rows": 2697,
+    "events": 98,
+    "train_events": 73,
+    "holdout_events": 25,
+    "holdout_rows": 615,
+    "share_of_holdout_with_unsettled_quotes": 0.655,
+    "model_brier": 0.10073493560426604,
+    "mid_brier": 0.1027329674796748,
+    "model_logloss": 0.316893994808197,
+    "mid_logloss": 0.31816884697648073,
+    "brier_diff_model_minus_mid": -0.0019980318754087567,
+    "brier_diff_95ci_event_bootstrap": [
+      -0.008966626432378003,
+      0.003722475050240111
+    ],
+    "events_model_beats_mid": 7,
+    "no_only_backtest": {
+      "minimum_predicted_edge_dollars": 0.03,
+      "trades": 119,
+      "wins": 89,
+      "net_pnl_dollars_per_contract": 3.56,
+      "capital_deployed_dollars": 85.44,
+      "return_on_deployed_capital": 0.0417,
+      "mean_predicted_edge_dollars": 0.0732
+    }
+  },
+  {
+    "file": "data/obs_360min.csv",
+    "rows": 2429,
+    "events": 90,
+    "train_events": 67,
+    "holdout_events": 23,
+    "holdout_rows": 550,
+    "share_of_holdout_with_unsettled_quotes": 0.658,
+    "model_brier": 0.10849543861508651,
+    "mid_brier": 0.10197736363636363,
+    "model_logloss": 0.3467038869857788,
+    "mid_logloss": 0.3177797518498561,
+    "brier_diff_model_minus_mid": 0.006518074978722879,
+    "brier_diff_95ci_event_bootstrap": [
+      0.001441063128797151,
+      0.013682213768901573
+    ],
+    "events_model_beats_mid": 4,
+    "no_only_backtest": {
+      "minimum_predicted_edge_dollars": 0.03,
+      "trades": 113,
+      "wins": 51,
+      "net_pnl_dollars_per_contract": 1.45,
+      "capital_deployed_dollars": 49.55,
+      "return_on_deployed_capital": 0.0293,
+      "mean_predicted_edge_dollars": 0.0734
+    }
+  }
+]
